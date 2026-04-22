@@ -1,6 +1,6 @@
 # coren-app-be
 
-Go REST API (hexagonal architecture) that manages user profiles, credits, free trial, and license verification for the Corix ecosystem.
+Go REST API (hexagonal architecture) that manages user profiles, credits, free trial, and license verification for the Coren ecosystem.
 
 ## Port: 8084
 
