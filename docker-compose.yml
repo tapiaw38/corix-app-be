@@ -1,0 +1,16 @@
+version: '3.9'
+services:
+  corix-app-db:
+    image: postgres:16-alpine
+    container_name: corix-app-db
+    environment:
+      POSTGRES_DB: corix-app-db
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5436:5432"
+    volumes:
+      - corix_app_db_data:/var/lib/postgresql/data
+
+volumes:
+  corix_app_db_data:
