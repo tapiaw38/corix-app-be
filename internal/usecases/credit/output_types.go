@@ -3,7 +3,7 @@ package credit
 import (
 	"time"
 
-	"github.com/tapiaw38/corix-app-be/internal/domain"
+	"github.com/tapiaw38/coren-app-be/internal/domain"
 )
 
 type CreditTransactionOutput struct {
@@ -16,7 +16,7 @@ type CreditTransactionOutput struct {
 }
 
 type BalanceOutput struct {
-	Balance      int64                     `json:"balance"`
+	Balance      int64                      `json:"balance"`
 	Transactions []*CreditTransactionOutput `json:"transactions"`
 }
 

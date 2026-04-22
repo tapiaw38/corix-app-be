@@ -1,4 +1,4 @@
-# corix-app-be
+# coren-app-be
 
 Go REST API (hexagonal architecture) that manages user profiles, credits, free trial, and license verification for the Corix ecosystem.
 

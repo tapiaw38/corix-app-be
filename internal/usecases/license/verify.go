@@ -4,10 +4,10 @@ import (
 	"context"
 	"time"
 
-	uprof "github.com/tapiaw38/corix-app-be/internal/adapters/datasources/repositories/user_profile"
-	"github.com/tapiaw38/corix-app-be/internal/platform/appcontext"
-	apperrors "github.com/tapiaw38/corix-app-be/internal/platform/errors"
-	"github.com/tapiaw38/corix-app-be/internal/platform/errors/mappings"
+	uprof "github.com/tapiaw38/coren-app-be/internal/adapters/datasources/repositories/user_profile"
+	"github.com/tapiaw38/coren-app-be/internal/platform/appcontext"
+	apperrors "github.com/tapiaw38/coren-app-be/internal/platform/errors"
+	"github.com/tapiaw38/coren-app-be/internal/platform/errors/mappings"
 )
 
 type VerifyUsecase interface {
@@ -19,7 +19,7 @@ type VerifyUsecase interface {
 //   - plan: always "beta"
 //   - status: "beta" while in free trial, "expired" after
 //   - has_subscription: always false
-//   - grace_active: always false (corix-proxi handles grace)
+//   - grace_active: always false (coren-proxi handles grace)
 //   - credits: always 0
 //   - is_active: true during free trial, false when expired
 //   - is_in_free_trial: true while free_trial_ends_at > now()

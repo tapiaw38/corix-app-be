@@ -5,7 +5,7 @@ import (
 	"os"
 
 	"github.com/joho/godotenv"
-	"github.com/tapiaw38/corix-app-be/internal/platform/config"
+	"github.com/tapiaw38/coren-app-be/internal/platform/config"
 )
 
 func initConfig() error {
@@ -14,14 +14,14 @@ func initConfig() error {
 	}
 
 	cfg := &config.ConfigurationService{
-		AppName: getEnv("APP_NAME", "corix-app-be"),
+		AppName: getEnv("APP_NAME", "coren-app-be"),
 		ServerConfig: config.ServerConfig{
 			GinMode:   config.GinModeServer(getEnv("GIN_MODE", "release")),
 			Port:      getEnv("PORT", "8085"),
 			JWTSecret: getEnv("JWT_SECRET", "secret"),
 		},
 		DBConfig: config.DBConfig{
-			DatabaseURL: getEnv("DATABASE_URL", "postgres://postgres:postgres@localhost:5432/corix-app-db?sslmode=disable"),
+			DatabaseURL: getEnv("DATABASE_URL", "postgres://postgres:postgres@localhost:5432/coren-app-db?sslmode=disable"),
 		},
 		ServicesConfig: config.ServicesConfig{
 			AuthAPIURL: getEnv("AUTH_API_URL", "http://localhost:8082"),

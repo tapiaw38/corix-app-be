@@ -4,7 +4,7 @@ import (
 	"errors"
 
 	"github.com/golang-jwt/jwt"
-	"github.com/tapiaw38/corix-app-be/internal/platform/config"
+	"github.com/tapiaw38/coren-app-be/internal/platform/config"
 )
 
 type CustomClaims struct {

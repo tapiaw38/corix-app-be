@@ -4,7 +4,7 @@ import (
 	"net/http"
 
 	"github.com/gin-gonic/gin"
-	userprofile "github.com/tapiaw38/corix-app-be/internal/usecases/user_profile"
+	userprofile "github.com/tapiaw38/coren-app-be/internal/usecases/user_profile"
 )
 
 func NewGetUserHandler(usecase userprofile.GetUsecase) gin.HandlerFunc {

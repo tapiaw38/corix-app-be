@@ -6,9 +6,9 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/tapiaw38/corix-app-be/internal/domain"
-	apperrors "github.com/tapiaw38/corix-app-be/internal/platform/errors"
-	"github.com/tapiaw38/corix-app-be/internal/platform/errors/mappings"
+	"github.com/tapiaw38/coren-app-be/internal/domain"
+	apperrors "github.com/tapiaw38/coren-app-be/internal/platform/errors"
+	"github.com/tapiaw38/coren-app-be/internal/platform/errors/mappings"
 )
 
 func (r *repository) Get(ctx context.Context, filters GetFilterOptions) (*domain.UserProfile, apperrors.ApplicationError) {

@@ -4,9 +4,9 @@ import (
 	"net/http"
 
 	"github.com/gin-gonic/gin"
-	apperrors "github.com/tapiaw38/corix-app-be/internal/platform/errors"
-	"github.com/tapiaw38/corix-app-be/internal/platform/errors/mappings"
-	userprofile "github.com/tapiaw38/corix-app-be/internal/usecases/user_profile"
+	apperrors "github.com/tapiaw38/coren-app-be/internal/platform/errors"
+	"github.com/tapiaw38/coren-app-be/internal/platform/errors/mappings"
+	userprofile "github.com/tapiaw38/coren-app-be/internal/usecases/user_profile"
 )
 
 type blockInput struct {

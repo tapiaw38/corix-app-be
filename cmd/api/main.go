@@ -6,13 +6,13 @@ import (
 
 	"github.com/gin-contrib/cors"
 	"github.com/gin-gonic/gin"
-	"github.com/tapiaw38/corix-app-be/internal/adapters/datasources/repositories"
-	"github.com/tapiaw38/corix-app-be/internal/adapters/web"
-	"github.com/tapiaw38/corix-app-be/internal/platform/appcontext"
-	"github.com/tapiaw38/corix-app-be/internal/platform/config"
-	"github.com/tapiaw38/corix-app-be/internal/platform/database"
-	"github.com/tapiaw38/corix-app-be/internal/platform/device"
-	"github.com/tapiaw38/corix-app-be/internal/usecases"
+	"github.com/tapiaw38/coren-app-be/internal/adapters/datasources/repositories"
+	"github.com/tapiaw38/coren-app-be/internal/adapters/web"
+	"github.com/tapiaw38/coren-app-be/internal/platform/appcontext"
+	"github.com/tapiaw38/coren-app-be/internal/platform/config"
+	"github.com/tapiaw38/coren-app-be/internal/platform/database"
+	"github.com/tapiaw38/coren-app-be/internal/platform/device"
+	"github.com/tapiaw38/coren-app-be/internal/usecases"
 )
 
 func main() {

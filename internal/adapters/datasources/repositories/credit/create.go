@@ -3,9 +3,9 @@ package credit
 import (
 	"context"
 
-	"github.com/tapiaw38/corix-app-be/internal/domain"
-	apperrors "github.com/tapiaw38/corix-app-be/internal/platform/errors"
-	"github.com/tapiaw38/corix-app-be/internal/platform/errors/mappings"
+	"github.com/tapiaw38/coren-app-be/internal/domain"
+	apperrors "github.com/tapiaw38/coren-app-be/internal/platform/errors"
+	"github.com/tapiaw38/coren-app-be/internal/platform/errors/mappings"
 )
 
 func (r *repository) Create(ctx context.Context, tx domain.CreditTransaction) (string, apperrors.ApplicationError) {

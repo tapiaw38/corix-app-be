@@ -3,7 +3,7 @@ package user_profile
 import (
 	"time"
 
-	"github.com/tapiaw38/corix-app-be/internal/domain"
+	"github.com/tapiaw38/coren-app-be/internal/domain"
 )
 
 type UserProfileOutput struct {

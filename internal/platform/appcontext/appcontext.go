@@ -1,8 +1,8 @@
 package appcontext
 
 import (
-	"github.com/tapiaw38/corix-app-be/internal/adapters/datasources/repositories"
-	"github.com/tapiaw38/corix-app-be/internal/platform/config"
+	"github.com/tapiaw38/coren-app-be/internal/adapters/datasources/repositories"
+	"github.com/tapiaw38/coren-app-be/internal/platform/config"
 )
 
 type Context struct {

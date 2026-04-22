@@ -1,4 +1,4 @@
-module github.com/tapiaw38/corix-app-be
+module github.com/tapiaw38/coren-app-be
 
 go 1.24.1
 

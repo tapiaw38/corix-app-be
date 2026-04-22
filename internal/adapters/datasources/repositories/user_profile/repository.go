@@ -4,8 +4,8 @@ import (
 	"context"
 	"database/sql"
 
-	"github.com/tapiaw38/corix-app-be/internal/domain"
-	apperrors "github.com/tapiaw38/corix-app-be/internal/platform/errors"
+	"github.com/tapiaw38/coren-app-be/internal/domain"
+	apperrors "github.com/tapiaw38/coren-app-be/internal/platform/errors"
 )
 
 type (

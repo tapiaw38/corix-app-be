@@ -5,8 +5,8 @@ import "time"
 type CreditTxType string
 
 const (
-	CreditTxTypeAdd  CreditTxType = "add"
-	CreditTxTypeUse  CreditTxType = "use"
+	CreditTxTypeAdd CreditTxType = "add"
+	CreditTxTypeUse CreditTxType = "use"
 )
 
 type CreditTransaction struct {

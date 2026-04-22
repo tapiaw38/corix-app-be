@@ -7,7 +7,7 @@ import (
 	"strings"
 
 	"github.com/gin-gonic/gin"
-	"github.com/tapiaw38/corix-app-be/internal/platform/config"
+	"github.com/tapiaw38/coren-app-be/internal/platform/config"
 )
 
 type meUserResponse struct {

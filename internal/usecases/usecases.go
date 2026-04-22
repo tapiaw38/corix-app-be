@@ -1,10 +1,10 @@
 package usecases
 
 import (
-	"github.com/tapiaw38/corix-app-be/internal/platform/appcontext"
-	"github.com/tapiaw38/corix-app-be/internal/usecases/credit"
-	"github.com/tapiaw38/corix-app-be/internal/usecases/license"
-	userprofile "github.com/tapiaw38/corix-app-be/internal/usecases/user_profile"
+	"github.com/tapiaw38/coren-app-be/internal/platform/appcontext"
+	"github.com/tapiaw38/coren-app-be/internal/usecases/credit"
+	"github.com/tapiaw38/coren-app-be/internal/usecases/license"
+	userprofile "github.com/tapiaw38/coren-app-be/internal/usecases/user_profile"
 )
 
 type Usecases struct {
@@ -14,10 +14,10 @@ type Usecases struct {
 }
 
 type UserProfile struct {
-	CreateOrGetUsecase    userprofile.CreateOrGetUsecase
-	GetUsecase            userprofile.GetUsecase
-	ListUsecase           userprofile.ListUsecase
-	BlockUsecase          userprofile.BlockUsecase
+	CreateOrGetUsecase     userprofile.CreateOrGetUsecase
+	GetUsecase             userprofile.GetUsecase
+	ListUsecase            userprofile.ListUsecase
+	BlockUsecase           userprofile.BlockUsecase
 	ExtendFreeTrialUsecase userprofile.ExtendFreeTrialUsecase
 }
 
@@ -33,10 +33,10 @@ type License struct {
 func CreateUsecases(contextFactory appcontext.Factory) *Usecases {
 	return &Usecases{
 		UserProfile: UserProfile{
-			CreateOrGetUsecase:    userprofile.NewCreateOrGetUsecase(contextFactory),
-			GetUsecase:            userprofile.NewGetUsecase(contextFactory),
-			ListUsecase:           userprofile.NewListUsecase(contextFactory),
-			BlockUsecase:          userprofile.NewBlockUsecase(contextFactory),
+			CreateOrGetUsecase:     userprofile.NewCreateOrGetUsecase(contextFactory),
+			GetUsecase:             userprofile.NewGetUsecase(contextFactory),
+			ListUsecase:            userprofile.NewListUsecase(contextFactory),
+			BlockUsecase:           userprofile.NewBlockUsecase(contextFactory),
 			ExtendFreeTrialUsecase: userprofile.NewExtendFreeTrialUsecase(contextFactory),
 		},
 		Credit: Credit{

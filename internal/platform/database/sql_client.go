@@ -11,7 +11,7 @@ import (
 	_ "github.com/golang-migrate/migrate/v4/database/postgres"
 	_ "github.com/golang-migrate/migrate/v4/source/file"
 	_ "github.com/lib/pq"
-	"github.com/tapiaw38/corix-app-be/internal/platform/config"
+	"github.com/tapiaw38/coren-app-be/internal/platform/config"
 )
 
 var sqlClient *sql.DB

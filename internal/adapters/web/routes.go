@@ -2,12 +2,12 @@ package web
 
 import (
 	"github.com/gin-gonic/gin"
-	adminhandler "github.com/tapiaw38/corix-app-be/internal/adapters/web/handlers/admin"
-	devicehandler "github.com/tapiaw38/corix-app-be/internal/adapters/web/handlers/device"
-	userhandler "github.com/tapiaw38/corix-app-be/internal/adapters/web/handlers/user"
-	"github.com/tapiaw38/corix-app-be/internal/adapters/web/middlewares"
-	devicestore "github.com/tapiaw38/corix-app-be/internal/platform/device"
-	"github.com/tapiaw38/corix-app-be/internal/usecases"
+	adminhandler "github.com/tapiaw38/coren-app-be/internal/adapters/web/handlers/admin"
+	devicehandler "github.com/tapiaw38/coren-app-be/internal/adapters/web/handlers/device"
+	userhandler "github.com/tapiaw38/coren-app-be/internal/adapters/web/handlers/user"
+	"github.com/tapiaw38/coren-app-be/internal/adapters/web/middlewares"
+	devicestore "github.com/tapiaw38/coren-app-be/internal/platform/device"
+	"github.com/tapiaw38/coren-app-be/internal/usecases"
 )
 
 func RegisterApplicationRoutes(app *gin.Engine, useCases *usecases.Usecases, store *devicestore.Store) {

@@ -5,7 +5,7 @@ import (
 	"encoding/json"
 	"log"
 
-	"github.com/tapiaw38/corix-app-be/internal/platform/errors/mappings"
+	"github.com/tapiaw38/coren-app-be/internal/platform/errors/mappings"
 )
 
 type ApplicationError interface {
@@ -24,11 +24,11 @@ type applicationError struct {
 	originalMessage string
 }
 
-func (e *applicationError) InternalCode() string              { return e.errorDetails.InternalCode }
-func (e *applicationError) StatusCode() int                   { return e.errorDetails.StatusCode }
-func (e *applicationError) Message() string                   { return e.errorDetails.Message }
-func (e *applicationError) OriginalMessage() string           { return e.originalMessage }
-func (e *applicationError) Error() string                     { return e.errorDetails.Message }
+func (e *applicationError) InternalCode() string                   { return e.errorDetails.InternalCode }
+func (e *applicationError) StatusCode() int                        { return e.errorDetails.StatusCode }
+func (e *applicationError) Message() string                        { return e.errorDetails.Message }
+func (e *applicationError) OriginalMessage() string                { return e.originalMessage }
+func (e *applicationError) Error() string                          { return e.errorDetails.Message }
 func (e *applicationError) IsBasedOn(d mappings.ErrorDetails) bool { return e.errorDetails == d }
 
 func (e *applicationError) Log(_ context.Context) {

@@ -3,9 +3,9 @@ package credit
 import (
 	"context"
 
-	uprof "github.com/tapiaw38/corix-app-be/internal/adapters/datasources/repositories/user_profile"
-	"github.com/tapiaw38/corix-app-be/internal/platform/appcontext"
-	apperrors "github.com/tapiaw38/corix-app-be/internal/platform/errors"
+	uprof "github.com/tapiaw38/coren-app-be/internal/adapters/datasources/repositories/user_profile"
+	"github.com/tapiaw38/coren-app-be/internal/platform/appcontext"
+	apperrors "github.com/tapiaw38/coren-app-be/internal/platform/errors"
 )
 
 type GetBalanceUsecase interface {

@@ -6,7 +6,7 @@ import (
 	"strings"
 
 	"github.com/gin-gonic/gin"
-	"github.com/tapiaw38/corix-app-be/internal/platform/auth"
+	"github.com/tapiaw38/coren-app-be/internal/platform/auth"
 )
 
 func AuthorizationMiddleware() gin.HandlerFunc {

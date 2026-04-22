@@ -6,11 +6,11 @@ import (
 	"time"
 
 	"github.com/google/uuid"
-	uprof "github.com/tapiaw38/corix-app-be/internal/adapters/datasources/repositories/user_profile"
-	"github.com/tapiaw38/corix-app-be/internal/domain"
-	"github.com/tapiaw38/corix-app-be/internal/platform/appcontext"
-	apperrors "github.com/tapiaw38/corix-app-be/internal/platform/errors"
-	"github.com/tapiaw38/corix-app-be/internal/platform/errors/mappings"
+	uprof "github.com/tapiaw38/coren-app-be/internal/adapters/datasources/repositories/user_profile"
+	"github.com/tapiaw38/coren-app-be/internal/domain"
+	"github.com/tapiaw38/coren-app-be/internal/platform/appcontext"
+	apperrors "github.com/tapiaw38/coren-app-be/internal/platform/errors"
+	"github.com/tapiaw38/coren-app-be/internal/platform/errors/mappings"
 )
 
 type AddUsecase interface {

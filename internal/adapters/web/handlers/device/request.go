@@ -7,7 +7,7 @@ import (
 	"time"
 
 	"github.com/gin-gonic/gin"
-	devicestore "github.com/tapiaw38/corix-app-be/internal/platform/device"
+	devicestore "github.com/tapiaw38/coren-app-be/internal/platform/device"
 )
 
 const deviceCodeTTL = 5 * time.Minute

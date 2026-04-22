@@ -4,7 +4,7 @@ import (
 	"net/http"
 
 	"github.com/gin-gonic/gin"
-	devicestore "github.com/tapiaw38/corix-app-be/internal/platform/device"
+	devicestore "github.com/tapiaw38/coren-app-be/internal/platform/device"
 )
 
 func NewConfirmHandler(store *devicestore.Store) gin.HandlerFunc {

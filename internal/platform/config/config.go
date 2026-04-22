@@ -11,9 +11,9 @@ type (
 	GinModeServer string
 
 	ConfigurationService struct {
-		AppName      string
-		ServerConfig ServerConfig
-		DBConfig     DBConfig
+		AppName        string
+		ServerConfig   ServerConfig
+		DBConfig       DBConfig
 		ServicesConfig ServicesConfig
 	}
 

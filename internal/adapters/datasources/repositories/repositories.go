@@ -3,8 +3,8 @@ package repositories
 import (
 	"database/sql"
 
-	"github.com/tapiaw38/corix-app-be/internal/adapters/datasources/repositories/credit"
-	"github.com/tapiaw38/corix-app-be/internal/adapters/datasources/repositories/user_profile"
+	"github.com/tapiaw38/coren-app-be/internal/adapters/datasources/repositories/credit"
+	"github.com/tapiaw38/coren-app-be/internal/adapters/datasources/repositories/user_profile"
 )
 
 type Repositories struct {

@@ -4,9 +4,9 @@ import (
 	"net/http"
 
 	"github.com/gin-gonic/gin"
-	"github.com/tapiaw38/corix-app-be/internal/usecases/credit"
-	apperrors "github.com/tapiaw38/corix-app-be/internal/platform/errors"
-	"github.com/tapiaw38/corix-app-be/internal/platform/errors/mappings"
+	apperrors "github.com/tapiaw38/coren-app-be/internal/platform/errors"
+	"github.com/tapiaw38/coren-app-be/internal/platform/errors/mappings"
+	"github.com/tapiaw38/coren-app-be/internal/usecases/credit"
 )
 
 func NewGetCreditsHandler(usecase credit.GetBalanceUsecase) gin.HandlerFunc {
